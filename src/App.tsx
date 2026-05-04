@@ -1,4 +1,5 @@
-import Home from './sections/Home';
+import Home from './sections/Home'
+import './styles/global.css'
 
 function App() {
   
