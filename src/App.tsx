@@ -17,7 +17,11 @@ function App() {
             rel='noreferrer'
             className='rounded-full bg-black-bg-primary/70 backdrop-blur p-2 sm:p-0 sm:bg-transparent sm:backdrop-blur-none'
           >
-            <img src="/icons/github.svg" alt="github logo" className="h-6 w-6 sm:h-8 sm:w-8" />
+            <img
+              src={`${import.meta.env.BASE_URL}icons/github.svg`}
+              alt="github logo"
+              className="h-6 w-6 sm:h-8 sm:w-8"
+            />
           </a>
 
           <a
@@ -26,7 +30,11 @@ function App() {
             rel='noreferrer'
             className='rounded-full bg-black-bg-primary/70 backdrop-blur p-2 sm:p-0 sm:bg-transparent sm:backdrop-blur-none'
           >
-            <img src="/icons/linkedin.svg" alt="linkedin logo" className="h-6 w-6 sm:h-8 sm:w-8" />
+            <img
+              src={`${import.meta.env.BASE_URL}icons/linkedin.svg`}
+              alt="linkedin logo"
+              className="h-6 w-6 sm:h-8 sm:w-8"
+            />
           </a>
         </div>
         <Home />
