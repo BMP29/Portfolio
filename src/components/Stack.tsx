@@ -1,5 +1,3 @@
-import React from 'react'
-
 const stack = [
   ['Java', 'SpringBoot', 'PostgreSql', 'React'],
   ['Tailwind', 'Next', 'Express', 'Postman', 'Git'],
