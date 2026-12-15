@@ -1,3 +1,7 @@
+# Aviso
+
+Eu sei que o link para o currículo ainda não está funcionando. Ainda não decidi se quero deixá-lo disponível publicamente.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
